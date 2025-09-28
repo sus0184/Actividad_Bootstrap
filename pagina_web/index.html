@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joji</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-mi" id="inicio">
+        <div class="container-fluid">
+            <a class="navbar-brand navbar-letra" href="#">Joji</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active  " style=color:#fff; aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-letra" href="#">Store</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle navbar-letra" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!--carrusel-->
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://wallpaperaccess.com/full/3063620.png" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://wallpaperaccess.com/full/3063621.png" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://wallpaperaccess.com/full/3063645.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!--botones-->
+    <br>
+    <br>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <a class="btn btn-primary btn-miboton" href="#inicio" role="button">Volver al inicio</a>
+    <a class="btn btn-primary btn-miboton" href="#about" role="button">Acerca del artista</a>
+    <a class="btn btn-primary btn-miboton" href="#albums" role="button">Albums</a>
+    <a class="btn btn-primary btn-miboton" href="#videos" role="button">Videos</a>
+    <a class="btn btn-primary btn-miboton" href="#galeria" role="button">Galeria de imagenes</a>
+
+    <a class="btn btn-primary btn-miboton" href="#" role="button">Pie de pagina </a>
+
+    <br>
+    <br>
+
+
+    <!--about--->
+    <section class="py-5 miabout" id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-5">
+                    <h2 class="display-5 fw-bold">Acerca del artista</h2>
+                    <p class="lead">Joji es un artista multifacético que ha conquistado la escena musical con su estilo
+                        único y emocional. Reconocido por fusionar géneros como R&B, lo-fi y pop alternativo, logra
+                        transmitir melancolía y sensibilidad en cada una de sus composiciones. <br><br>
+                        Sus letras exploran temas como el amor, la soledad y la vulnerabilidad, lo que lo ha convertido
+                        en un referente de la música contemporánea.<br> <br>Álbumes como Ballads 1, Nectar y Smithereens
+                        han consolidado su lugar en la industria, llevándolo a presentarse en importantes escenarios y
+                        festivales alrededor del mundo.
+                    </p>
+                </div>
+
+                <div class="col-md-6 offset-md-1">
+                    <div id="carouselExampleIndicators" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div id="carouselExample" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://i.pinimg.com/736x/84/44/a3/8444a331a2e3d7ef2cb44a083d32d15a.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/736x/36/a8/d9/36a8d916aa1b24c79ba981067d545b9f.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/1200x/8d/e0/78/8de0784d4f020704567db889c42c4ee5.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="d-inline-flex gap-1">
+            <a class="btn btn-primary botonesAbout" data-bs-toggle="collapse" href="#collapseExample" role="button"
+                aria-expanded="false" aria-controls="collapseExample">
+                Breve biografía
+            </a>
+        </p>
+        <div class="collapse" id="collapseExample">
+            <div class="card card-body">
+                George Kusunoki Miller de Kusunoki Mirā; Osaka, Japón, nacio el 16 de septiembre de 1993, conocido
+                artísticamente como Joji y anteriormente en internet como Filthy Frank o Pink Guy, es un cantautor,
+                músico, productor, actor y excreador de contenido en YouTube de origen nipo-australiano.
+            </div>
+        </div>
+    </section>
+
+
+
+    <!--cartas-->
+    <section id="albums">
+        <h1 class="titulo1">Albums</h1>
+        <div class="listaalbums">
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://lastfm.freetls.fastly.net/i/u/ar0/d8c9a5c3c15e2d25df132cb47236a4fc.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        Chloe Burbank Vol. 1</h5>
+                    <p class="card-text">Fue planeado como el primer álbum de George Miller bajo el nombre de Joji. Las
+                        dos canciones más destacadas del álbum, "Thom" y "You Suck Charlie", se lanzaron en 2015.</p>
+                </div>
+            </div>
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://t2.genius.com/unsafe/375x0/https%3A%2F%2Fimages.genius.com%2F36ea36178bca3d0dda385b8f2e9a56c2.1000x1000x1.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        Lost Instruments</h5>
+                    <p class="card-text">es una colección de temas inéditos del EP de Joji, In Tongues, lanzado en 2017.
+                    </p>
+                </div>
+            </div>
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://t2.genius.com/unsafe/375x0/https%3A%2F%2Fimages.genius.com%2F4944f88e4c5f57941bcda5dfc82841a1.1000x1000x1.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        In Tongues</h5>
+                    <p class="card-text">Es el EP debut de George Miller bajo el seudónimo de Joji. Su temática gira en
+                        torno a la tristeza y el desamor, temas ejemplificados por la portada: Joji estrangulándose y
+                        ahogándose. Lanzado en 2017.</p>
+                </div>
+            </div>
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://t2.genius.com/unsafe/375x0/https%3A%2F%2Fimages.genius.com%2F43206177b8cb19c5e1ef6d20eb08e792.1000x1000x1.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+
+                        In Tongues (Deluxe)</h5>
+                    <p class="card-text">Es la versión deluxe del EP debut de Joji, In Tongues .
+                        La edición deluxe se lanzó junto con el EP original y presenta 10 temas adicionales, como "I
+                        Don't Wanna Waste My Time" y "Plastic Taste".</p>
+                </div>
+            </div>
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://t2.genius.com/unsafe/375x0/https%3A%2F%2Fimages.genius.com%2F1526140da0035a75a4530e88c36a457f.1000x1000x1.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+
+                        BALLADS 1
+                    </h5>
+                    <p class="card-text"> incluye 12 canciones, cuenta con la participación del artista Trippie Redd y
+                        del productor Clams Casino , entre otros, y se lanzó el 26 de octubre de 2018 siendo uno de los
+                        mas exitosos de su carrera.</p>
+                </div>
+            </div>
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://t2.genius.com/unsafe/600x600/https%3A%2F%2Fimages.genius.com%2Fa5a7454f3a87b9b269f755b71e7c3c71.1000x1000x1.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+
+                        LOST BALLADS</h5>
+                    <p class="card-text">Lanzado el 16 de abril de 2019, Lost Ballads incluye 2 canciones inéditas,
+                        extraídas de su álbum BALLADS 1.
+
+                        Vendida en formato VHS, es una colaboración entre GUESS Originals y Joji.</p>
+                </div>
+            </div>
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://t2.genius.com/unsafe/600x600/https%3A%2F%2Fimages.genius.com%2F79c6343980b4513f2c46813301da0dec.1000x1000x1.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+
+                        Nectar</h5>
+                    <p class="card-text">Nectar es el segundo álbum de estudio de Joji, después de su disco debut
+                        BALLADS 1 , lanzado en octubre de 2018. El álbum cuenta con una variedad de cantantes, raperos y
+                        productores destacados.
+                    </p>
+                </div>
+            </div>
+            <div class="card albums" style="width: 18rem;">
+                <img src="https://t2.genius.com/unsafe/600x600/https%3A%2F%2Fimages.genius.com%2F00cc579aca9786a2d1ba1c995f828b44.1000x1000x1.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+
+                        SMITHEREENS</h5>
+                    <p class="card-text">Es su tercer álbum de estudio.
+                        Es la continuación de su segundo álbum, Nectar, lanzado a finales de 2020.
+
+                        El álbum se divide en dos caras: la cara A contiene las pistas 1 a 5 y la cara B, las pistas 6 a
+                        9.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Lista-->
+
+    <div class="listaCanciones" id="videos">
+        <h1>Videos</h1>
+        <p>Sus canciones mas conocidas</p>
+
+        <div class="list-group mi-list">
+            <a href="https://www.youtube.com/watch?v=K3Qzzggn--s&pp=ygUEam9qaQ%3D%3D"
+                class="list-group-item list-group-item-action">Slow Dancing in the Dark (2018)</a>
+            <a href="https://www.youtube.com/watch?v=FvOpPeKSf_4&pp=ygUEam9qaQ%3D%3D"
+                class="list-group-item list-group-item-action">Glimpse of Us (2022)</a>
+            <a href="https://www.youtube.com/watch?v=tG7wLK4aAOE&pp=ygUPam9qaSB5ZWFoIHJpZ2h0"
+                class="list-group-item list-group-item-action">YEAH RIGHT (2018)</a>
+            <a href="https://www.youtube.com/watch?v=K09_5IsgGe8&pp=ygUEam9qaQ%3D%3D"
+                class="list-group-item list-group-item-action">Run (2020)</a>
+            <a href="https://www.youtube.com/watch?v=UGB_Bsm5Unk&pp=ygUEam9qaQ%3D%3D"
+                class="list-group-item list-group-item-action">Ew (2020)</a>
+
+        </div>
+    </div>
+
+    <!--galeria-->
+    <div id="galeria">
+        <div class="accordion miAcordeon" id="accordionExample">
+            <h1 class="titulo2">Galeria de fotos</h1>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        BALLADS 1
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show contenidoAcordeon carruselAcordeon"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel"
+                            data-bs-interval="2000">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://i.pinimg.com/1200x/13/a7/65/13a765ccbb716ab005b4f69e248114a4.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/736x/76/88/9f/76889f4ce7c803a25ed7bd91df0a9cf2.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/1200x/cb/d8/70/cbd870b0a6aed1c5ebb4ed2c04b58322.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Nectar
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show contenidoAcordeon carruselAcordeon"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel"
+                            data-bs-interval="2000">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://i.pinimg.com/1200x/43/39/7a/43397a2cabffd4f265f6f3b768f06600.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/736x/3a/55/b0/3a55b0ac97d8ac57c299c7bcda9e85e8.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/1200x/8c/98/69/8c986925e04464a7f37d98f8b13687e5.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        SMITHEREENS
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show contenidoAcordeon carruselAcordeon"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel"
+                            data-bs-interval="2000">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://i.pinimg.com/736x/20/39/6f/20396ffaba5f0d4a51cf56b569e87233.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/1200x/33/2b/e7/332be7596662785be74e834fcc0a68c2.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://i.pinimg.com/1200x/89/9b/4d/899b4d67c3701b8bd662d94ef38c98fa.jpg"
+                                        class="d-block w-100" alt="...">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--footer-->
+    <footer class="text-center text-white mi-footer"  >
+        <div class="container-fluid p-4 pb-0">
+            <section>
+                <form action="">
+                    <div class="row d-flex justify-content-center">
+                        <div class="col-auto">
+                            <p class="pt-2">
+                                <strong>Contactanos</strong>
+                            </p>
+                        </div>
+                        <div class="col-md-5 col-12">
+                            <div class="form-outline form-white mb-4">
+                                <input type="email" id="form5Example2" class="form-control" />
+                                <label class="form-label" for="form5Example2">Email address</label>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <button type="submit" class="btn btn-outline-light mb-4">
+                                Enviar
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </div>
+
+        <div class="text-center p-3 mi-copy">
+            © 2025 Copyright: 
+            <a class="text-white" href="#">Joji.com</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

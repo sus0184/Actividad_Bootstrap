@@ -1,0 +1,150 @@
+:root {}
+
+body {
+    background-color: #580f13;
+}
+
+.btn-miboton {
+    background-color: #2b0407;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 7px;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.navbar-mi {
+    box-shadow: 70px;
+    background-color: #580f13;
+}
+
+.navbar-letra {
+    color: #fff;
+
+}
+
+.carousel-item img {
+    height: 100%;
+    width: 50vh;
+    object-fit: cover;
+}
+
+.titulo1 {
+    margin-top: 50px;
+    text-align: center;
+    color: #fff;
+}
+
+.listaalbums {
+    padding: 10;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+
+    align-items: stretch;
+
+}
+
+.albums {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    min-height: 300px;
+    margin: 10px;
+}
+
+.miabout {
+    background-color: #fff;
+}
+
+.miabout h2 {
+    margin-top: 70px;
+}
+
+.botonesAbout {
+    background-color: #2b0407;
+    border: none;
+    margin-left: 110px;
+}
+
+.listaCanciones {
+    background-color: #2b0407;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.mi-list {
+    width: 400px;
+    margin-top: 20px;
+}
+
+.mi-list a {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.miAcordeon {
+    background-color: #580f13;
+    margin-left: 150px;
+    margin-right: 150px;
+
+}
+
+.titulo2 {
+    color: #fff;
+    text-align: center;
+}
+
+.miAcordeon a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.miAcordeon img {
+    width: 30%;
+}
+
+.contenidoAcordeon {
+    background-color: #580f13;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+
+.imagenes {
+    display: flex;
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+    align-items: center;
+    align-content: center;
+}
+
+.carruselAcordeon {
+    background-color: black;
+}
+.carousel-item img {
+  height: 600px;
+  object-fit: cover;
+}
+
+.mi-footer{
+    background-color: #2b0407;
+    margin-top: 20px;
+}
+
+.mi-copy{
+    background-color: #160103;
+}
